@@ -1,5 +1,3 @@
-# Credits
-
 ## Project Name: micropg_lite
 A lightweight MicroPython library for interacting with PostgreSQL databases.
 
