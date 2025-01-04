@@ -12,7 +12,7 @@ The README.md file is used for the project description on PyPi.org. However, thi
 ### All necessary changes to the README.md file
 #### Section: Installation
 ````
-"1. Download the `micropg_lite.py` file from this repository to your local computer." 
+1. Download the `micropg_lite.py` file from this repository to your local computer.
 ````
 Replace with:
 ````
@@ -95,7 +95,7 @@ setup(
     keywords="micropython postgresql esp8266 database",
     project_urls={
         "Bug Tracker": "https://github.com/TimonW-Dev/micropg_lite/issues",
-        "Documentation": "https://github.com/TimonW-Dev/micropg_lite#readme",
+        "Documentation": "https://github.com/TimonW-Dev/micropg_lite/wiki",
         "Source Code": "https://github.com/TimonW-Dev/micropg_lite",
     },
 )
@@ -108,17 +108,15 @@ The package can now be packaged and published with the following commands.
 cd [local repo path]
 
 # Install packaging tools
-pip install setuptools wheel
+pip install setuptools wheel twine
 
 # Crate package
 python setup.py sdist bdist_wheel
 
 # Upload to pypi.org
 twine upload dist/*
-- Api Token:
-    Username: __token__
-    Password: token from pipy.org
 ````
+Then enter an API token from the website and press enter. Now everything will be uploaded and published.
 
 ## 5. Finalisation
 Finally, you have to check on PyPi.org whether everything worked and whether the display is good. If everything is ok, the local copy of the repository can be deleted.
