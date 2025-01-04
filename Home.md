@@ -14,6 +14,7 @@
 
 # Other Quicklinks
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite#readme">ℹ️ README</a></span>
+- <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/tree/main/examples">📁 Example Files</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/releases">📰 Releases</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/issues">🚩 Issues</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://pypi.org/project/micropg-lite/">🌐 PyPi.org</a></span>
