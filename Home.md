@@ -6,7 +6,7 @@
 > Use the navigation on the left side to call up the individual articles.
 
 # Wiki Quick links
-- <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/wiki/Example-list">✍️ Example list</a></span>
+- <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/wiki/Example-list">✍️ Example List</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/wiki/Possible-Error-Causes">❌ Possible Error Causes</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/wiki/Contribution-Guide">🤝 Contribution Guide</a></span>
 - <span style="font-size: 20px; line-height: 1.2;"><a href="https://github.com/TimonW-Dev/micropg_lite/wiki/Credits"> 📝 Credits</a></span>
