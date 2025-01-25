@@ -64,7 +64,7 @@ The release of micropg_lite V3.1 brings a further reduction in memory consumptio
 The RAM consumption from micropg_lite V2.1.1 to [micropg_lite V3](https://github.com/TimonW-Dev/micropg_lite/releases/tag/micropg_lite-3.0.0) has slightly increased due to all the features that have been brought back in this release. With the release of micropg_lite V3.1 the RAM consumption is now lower than micropg_lite 2.1.1 without losing any functions
 
 #### micropg_lite-V3.1.1 (25.1.2025)
-This version was never published on GitHub, as the files are identical to version 3.1.0. Due to an erroneous upload, the version on PyPi.org is now different.
+This version was never published on GitHub, as the files are identical to version 3.1.0. Due to an erroneous upload, the version on [PyPi.org](https://pypi.org/project/micropg-lite/) is now different.
 
 > GitHub version: micropg_lite-3.1.0 <br>
 > PyPi version: micropg_lite-3.1.1
