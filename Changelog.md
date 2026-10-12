@@ -77,4 +77,4 @@ Thanks to [Betafloof](https://github.com/BetaFloof) for the support and [pull re
 
 ## micropg_lite V1.0.0 — 06.06.2023
 
-The first release of micropg_lite ran on the ESP8266 and had many limitations.
+The first stable version of micropg_lite that ran on an ESP8266. It had many limitations.
