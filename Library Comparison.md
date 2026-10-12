@@ -1,5 +1,3 @@
-# Library Comparison
-
 Compare the features and RAM usage of each driver to choose the right PostgreSQL library for your MicroPython project.
 
 | Feature | [micropg](https://github.com/nakagami/micropg) | [micropg_lite](https://github.com/TimonW-Dev/micropg_lite) | [micropg_superlite](https://github.com/TimonW-Dev/micropg_superlite) |
