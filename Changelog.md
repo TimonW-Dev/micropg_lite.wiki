@@ -1,70 +1,80 @@
 # micropg_lite changelog
-Time format: DD.MM.YYYY
-## micropg_lite-V1.0.0 (06.06.2023)
-Very first version of micropg_lite which ran on the ESP8266.    
 
-### micropg_lite-V1.1.0 (29.09.2023)
-- `CHANGELOG.md` added
-- `VERSION` file removed
+Releases are listed from newest to oldest. Dates use the format `DD.MM.YYYY`.
 
-## micropg_lite-V2.0.0 (29.09.2023)
-micropg_lite-V2.0.0 uses way less RAM and enables the users to use more of their own code.
+## micropg_lite V4.0.0 — 12.10.2026
 
-**Changes**:
-- Removed a lot of unused variables
-- Removed specific error messages for more efficiency
-- `LICENSE` file updated (own MIT-License added)
-- `README.md` changes
-- Removed the `getServerData.py` (is no longer needed)
-    - Removed "self.tz_name" variable (was unused)
-    - Removed "self.server_version" variable (it didn't have any function)
-    - Added random generation for "client_nonce"
-- `memory-test.py` script added for testing in the examples/ directory
-- `docker-containers-setup.sh` script added in the examples/ directory
-- Code formatting
-- micropg_lite is now ready to make a pypi package
+- Fixed a UTF-8 encoding error.
+- Added optimizations that reduce memory consumption by up to 20%.
+- Updated the documentation.
+- Added the [library comparison](https://github.com/TimonW-Dev/micropg_lite/wiki/Library-Comparison) to the wiki.
 
-Thanks to [Betafloof](https://github.com/BetaFloof) for the support ([Pull request](https://github.com/TimonW-Dev/micropg_lite/pull/1))
+## micropg_lite V3.1.0 — 25.01.2025
 
-### micropg_lite-V2.1.0 (29.09.2023)
-- README.md updated
-- Made everything ready for the pypi.org package
+V3.1 uses less RAM than V2.1.1 while keeping all features.
 
-#### micropg_lite-V2.1.1 (11.03.2024)
-- Slight changes adopted from nakagami
+## micropg_lite V3.0.0 — 04.01.2025
 
-#### Memory test (12.03.2024, no release)
-- Replaced the old memory test by a new one which gives the exact bytes
-
-## micropg_lite-V3.0.0 (04.01.2025)
-**micropg_lite V3 has been optimized from scratch and contains almost all the functionalities of micropg. The RAM consumption is currently only slightly higher.**
+Micropg_lite V3 was optimized from scratch and restores almost all of micropg's
+functionality, with only a slightly higher RAM consumption.
 
 **Added support for:**
-- Escape parameters
-- "CREATE DATABASE" and"DROP DATABASE"
-- Rollback
-- SSL
-- ...other features which were not supported in micropg_lite V2
 
-**Lasting restrictions:**
-- reduced error handling
-- no MD5 auth method support
-- No native support for the so-called "executemany" function
+- Escaped parameters.
+- `CREATE DATABASE` and `DROP DATABASE`.
+- Rollback.
+- SSL.
+- And other features that were not supported in micropg_lite V2.
 
+**Remaining restrictions:**
+
+- Reduced error handling.
+- No MD5 authentication support.
+- No native support for `executemany`.
 
 **Additional changes:**
-- New structure of the wiki ([link](https://github.com/TimonW-Dev/micropg_lite/wiki))
-- Improved example files ([directory](https://github.com/TimonW-Dev/micropg_lite/tree/main/examples))
-- A new test script has been developed ([directory](https://github.com/TimonW-Dev/micropg_lite/tree/main/development_testfiles))
 
+- Restructured the [wiki](https://github.com/TimonW-Dev/micropg_lite/wiki).
+- Improved the [example files](https://github.com/TimonW-Dev/micropg_lite/tree/main/examples).
+- Added a [test script](https://github.com/TimonW-Dev/micropg_lite/tree/main/development_testfiles).
 
-### micropg_lite-V3.1.0 (25.1.2025)
-The release of micropg_lite V3.1 brings a further reduction in memory consumption without any restrictions.
+- Replaced the old memory test with a new one that reports the exact number of bytes.
 
-The RAM consumption from micropg_lite V2.1.1 to [micropg_lite V3](https://github.com/TimonW-Dev/micropg_lite/releases/tag/micropg_lite-3.0.0) has slightly increased due to all the features that have been brought back in this release. With the release of micropg_lite V3.1 the RAM consumption is now lower than micropg_lite 2.1.1 without losing any functions
+## micropg_lite V2.1.1 — 11.03.2024
 
-### micropg_lite-V4.0.0 (12.10.2026)
-- Fixed a UTF-8 encoding error
-- Added optimizations that reduce memory consumption by up to 20%
-- Updated the documentation
-- Added Library Comparison
+- Incorporated minor changes from nakagami.
+
+## micropg_lite V2.1.0 — 29.09.2023
+
+- Updated the README.
+- Prepared the project for publication on [PyPI](https://pypi.org/).
+
+## micropg_lite V2.0.0 — 29.09.2023
+
+V2.0.0 uses significantly less RAM, leaving users more room for their own code.
+
+**Changes:**
+
+- Removed many unused variables.
+- Removed detailed error messages to improve efficiency.
+- Updated the `LICENSE` file with the project's MIT license.
+- Updated the README.
+- Removed the no-longer-needed `getServerData.py` script:
+  - Removed the unused `self.tz_name` variable.
+  - Removed the unused `self.server_version` variable.
+  - Added random generation for `client_nonce`.
+- Added `memory-test.py` to the `examples/` directory.
+- Added `docker-containers-setup.sh` to the `examples/` directory.
+- Applied code formatting.
+- Prepared micropg_lite for publication as a PyPI package.
+
+Thanks to [Betafloof](https://github.com/BetaFloof) for the support and [pull request #1](https://github.com/TimonW-Dev/micropg_lite/pull/1).
+
+## micropg_lite V1.1.0 — 29.09.2023
+
+- Added `CHANGELOG.md`.
+- Removed the `VERSION` file.
+
+## micropg_lite V1.0.0 — 06.06.2023
+
+The first release of micropg_lite ran on the ESP8266 and had many limitations.
