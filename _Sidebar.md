@@ -12,4 +12,3 @@
 - **[Changelog](https://github.com/TimonW-Dev/micropg_lite/wiki/Changelog)**
 - **[Contribution Guide](https://github.com/TimonW-Dev/micropg_lite/wiki/Contribution-Guide)**
 - **[Credits](https://github.com/TimonW-Dev/micropg_lite/wiki/Credits)**
-- **[PyPi.org Packaging Guide](https://github.com/TimonW-Dev/micropg_lite/wiki/PyPi.org-Packaging-Guide)**
