@@ -22,13 +22,13 @@ Replace with:
 ---
 
 ````
-**Hint** for the Thony IDE:
+**Hint** for the Thonny IDE:
     
     Open in the top bar the "View" menu and make sure that the entry "Files" has a "✓", if not then click on "Files". Now you can directly download and upload files from your computer to the microcontroller. You also can create folders on the microcontroller.
 ````
 Replace with:
 ````
-    **Hint** for the Thony IDE:
+    **Hint** for the Thonny IDE:
     
     Open in the top bar the "View" menu and make sure that the entry "Files" has a "+", if not then click on "Files". Now you can directly download and upload files from your computer to the microcontroller. You also can create folders on the microcontroller.
 ````
@@ -73,7 +73,7 @@ setup(
     name="micropg_lite", 
     version="X.X.X", # To Do: Replace this string with the current version
     author="TimonW-Dev",
-    author_email="timon-github@outlook.com",
+    author_email="timon.github@outlook.com",
     description=(
         "A lightweight PostgreSQL database driver for MicroPython, designed for microcontrollers (e.g., ESP8266) with limited RAM."
     ),
@@ -110,7 +110,7 @@ cd [local repo path]
 # Install packaging tools
 pip install setuptools wheel twine
 
-# Crate package
+# Create package
 python setup.py sdist bdist_wheel
 
 # Upload to pypi.org

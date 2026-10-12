@@ -15,7 +15,7 @@ conn = micropg_lite.connect(host='127.0.0.1', user='postgres', password='123456'
 conn.close()
 ````
 
-## Execute SQL any querry (except: create or drop database)
+## Execute SQL any query (except: create or drop database)
 ````Python
 cur.execute('INSERT INTO customers (id, firstName, lastName, email) VALUES (%s, %s, %s, %s)', [5, 'David', 'Wilson', 'david.wilson@example.com'])
 ````

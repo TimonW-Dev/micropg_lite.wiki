@@ -34,13 +34,13 @@ Special thanks to the MicroPython community for their dedication and innovation,
 
 ## License
 
-This project is distributed under the **[License Name, e.g., MIT License]**. See the [LICENSE](./LICENSE) file for more details.
+This project is distributed under the **MIT License**. See the [LICENSE](https://github.com/TimonW-Dev/micropg_lite/blob/main/LICENSE) for more details.
 
 ---
 
 ## Support
 
-If there are any problems, questions, bugs or suggestions for improvement, please open an [issue](https://github.com/TimonW-Dev/micropg_lite/issues) on this Github repository or write an email to the email address linked in [my profile](https://github.com/TimonW-Dev). We are happy to provide the necessary free support to help you with your micropg_lite requests.
+If there are any problems, questions, bugs or suggestions for improvement, please open an [issue](https://github.com/TimonW-Dev/micropg_lite/issues) on this GitHub repository or write an email to the email address linked in [my profile](https://github.com/TimonW-Dev). We are happy to provide the necessary free support to help you with your micropg_lite requests. Please keep in mind that micropg_lite is an open-source project released under the MIT License and maintained on a voluntary basis, so support is provided as time allows.
 
 ---
 

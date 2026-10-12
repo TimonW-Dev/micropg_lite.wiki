@@ -12,8 +12,8 @@ micropg_lite-V2.0.0 uses way less RAM and enables the users to use more of their
 
 **Changes**:
 - Removed a lot of unused variables
-- Removed specific errormessages for more efficency
-- `LICENSE` file updated (own MIT-Lincense added)
+- Removed specific error messages for more efficiency
+- `LICENSE` file updated (own MIT-License added)
 - `README.md` changes
 - Removed the `getServerData.py` (is no longer needed)
     - Removed "self.tz_name" variable (was unused)
@@ -63,8 +63,8 @@ The release of micropg_lite V3.1 brings a further reduction in memory consumptio
 
 The RAM consumption from micropg_lite V2.1.1 to [micropg_lite V3](https://github.com/TimonW-Dev/micropg_lite/releases/tag/micropg_lite-3.0.0) has slightly increased due to all the features that have been brought back in this release. With the release of micropg_lite V3.1 the RAM consumption is now lower than micropg_lite 2.1.1 without losing any functions
 
-#### micropg_lite-V3.1.1 (25.1.2025)
-This version was never published on GitHub, as the files are identical to version 3.1.0. Due to an erroneous upload, the version on [PyPi.org](https://pypi.org/project/micropg-lite/) is now different.
-
-> GitHub version: micropg_lite-3.1.0 <br>
-> PyPi version: micropg_lite-3.1.1
+### micropg_lite-V4.0.0 (12.10.2026)
+- Fixed a UTF-8 encoding error
+- Added optimizations that reduce memory consumption by up to 20%
+- Updated the documentation
+- Added Library Comparison

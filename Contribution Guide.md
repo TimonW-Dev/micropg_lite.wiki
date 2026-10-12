@@ -2,7 +2,7 @@ We would be very happy if you would help us with improvement ideas for the next 
 
 ## Developing micropg_lite is not that difficult. 
 Here is everything you need:
-- microchip with micropyhton
+- microchip with MicroPython
 - PostgreSQL database with SSL
 - Fork of this repository
 - Motivation and time
