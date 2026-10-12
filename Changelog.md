@@ -2,12 +2,12 @@
 
 Releases are listed from newest to oldest. Dates use the format `DD.MM.YYYY`.
 
-## micropg_lite V4.0.0 — 12.10.2026
+## micropg_lite v4.0.0 — 12.10.2026
 
-- Fixed a UTF-8 encoding error.
-- Added optimizations that reduce memory consumption by up to 20%.
-- Updated the documentation.
-- Added the [library comparison](https://github.com/TimonW-Dev/micropg_lite/wiki/Library-Comparison) to the wiki.
+- Fixed UTF-8 error.
+- Reduced memory consumption by up to 20% through code and startup optimizations.
+- Added GitHub Actions workflows to build the `.mpy` file and publish releases to PyPI.
+- Updated the documentation and added a [library comparison](https://github.com/TimonW-Dev/micropg_lite/wiki/Library-Comparison).
 
 ## micropg_lite V3.1.0 — 25.01.2025
 
